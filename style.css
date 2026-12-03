@@ -253,3 +253,30 @@ main {
   text-decoration: none;
   padding: 10px 0;
 }
+/* ---------- Footer ---------- */
+footer {
+  border-top: 1px solid #BDBDBD;
+  margin-top: 64px;
+}
+
+footer p {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  font-size: 14px;
+  color: #555555;
+}
+
+footer a {
+  color: #1F1F1F;
+}
+/* ---------- Responsivo ---------- */
+@media (max-width: 640px) {
+  #hero h1 {
+    font-size: 32px;
+  }
+
+  #contagem span {
+    font-size: 28px;
+  }
+}
