@@ -1,0 +1,30 @@
+/* ==========================================================
+   Copa Feminina 2027 — Wireframe visual
+   Fonte: Inter · Paleta: preto, branco e cinzas
+   ========================================================== */
+
+/* ---------- Reset ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Acessibilidade: texto só para leitores de tela */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1F1F1F;
+  background: #FFFFFF;
+  line-height: 1.5;
+}
