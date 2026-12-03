@@ -184,3 +184,72 @@ main {
   font-weight: 400;
   color: #555555;
 }
+/* ---------- Ingressos (#ingressos) ---------- */
+#ingressos {
+  margin-top: 32px;
+  border: 2px solid #1F1F1F;
+  border-radius: 12px;
+  padding: 28px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#ingressos > div {
+  flex: 1 1 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#ingressos h2 {
+  font-size: 26px;
+}
+
+#ingressos p {
+  font-size: 16px;
+  color: #444444;
+}
+/* ---------- Explore a Copa (#explore) ---------- */
+#explore {
+  padding: 56px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#explore > h2 {
+  font-size: 28px;
+}
+
+#explore > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+#explore article {
+  border: 1px solid #BDBDBD;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#explore h3 {
+  font-size: 20px;
+}
+
+#explore article p {
+  color: #444444;
+}
+
+#explore article a {
+  color: #1F1F1F;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 0;
+}
