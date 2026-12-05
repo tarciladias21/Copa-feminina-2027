@@ -30,7 +30,7 @@ body {
 }
 /* ---------- Header ---------- */
 header {
-  border-bottom: 1px solid #BDBDBD;
+  border-bottom: 1px solid #bdbdbd;
 }
 
 header > div {
@@ -46,7 +46,7 @@ header > div {
 header > div > a {
   font-weight: 700;
   font-size: 20px;
-  color: #1F1F1F;
+  color: #14db35;
   text-decoration: none;
   padding: 10px 0;
 }
@@ -59,7 +59,7 @@ nav ul {
 nav a {
   display: inline-block;
   padding: 12px 14px;
-  color: #1F1F1F;
+  color: #1ab6d1;
   text-decoration: none;
 }
 
@@ -96,7 +96,7 @@ main {
 
 #hero > div:first-child > p {
   font-size: 18px;
-  color: #444444;
+  color: #0fe71a;
 }
 
 #hero > div:first-child > div {
