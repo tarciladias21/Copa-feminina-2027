@@ -1,15 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <!-- Configurações da página -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Início • Copa Feminina 2027</title>
+    <title>Seleções - Copa Feminina 2027</title>
 </head>
+
 <body>
+
+    <!-- PARTE 1: CABEÇALHO -->
     <header>
         <div>
             <a href="index.html">Copa Feminina 2027</a>
-            <nav aria-label="Navegação principal">
+
+            <nav aria-label="principal">
                 <ul>
                     <li><a href="index.html">Início</a></li>
                     <li><a href="selecoes.html">Seleções</a></li>
@@ -20,6 +26,76 @@
         </div>
     </header>
 
-    
+    <!-- PARTE 2: CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- Título da página -->
+        <section>
+            <p>Brasil</p>
+
+            <h1>Seleções classificadas</h1>
+
+            <p>
+                32 vagas no total. A lista cresce conforme
+                as eliminatórias e a repescagem terminam.
+            </p>
+        </section>
+
+        <!-- PARTE 3: FILTROS POR CONFEDERAÇÃO -->
+        <section>
+            <a href="todas.html">Todas</a>
+            <a href="AFC.html">AFC</a>
+            <a href="CAF.html">CAF</a>
+            <a href="Concacaf.html">CONCACAF</a>
+            <a href="Conmebol.html">CONMEBOL</a>
+            <a href="OFC.html">OFC</a>
+            <a href="UEFA.html">UEFA</a>
+        </section>
+
+        <!-- PARTE 4: BUSCAR SELEÇÃO -->
+        <section>
+            <article>
+                <h2>Buscar seleção</h2>
+
+                <form action="buscar.html" method="get">
+                    <label for="busca">
+                        Digite um nome:
+                    </label>
+
+                    <input type="text"
+                           id="busca"
+                           name="busca"
+                           required>
+
+                    <button type="submit">Buscar</button>
+                </form>
+            </article>
+        </section>
+
+        <!-- PARTE 5: CARD DA SELEÇÃO -->
+        <section>
+            <article>
+                <div class="card">
+
+                    <!-- Bandeira ou sigla -->
+                    <div class="bandeira">
+                        Bandeira ou sigla
+                    </div>
+
+                    <h3>[Nome da seleção]</h3>
+
+                    <p>[Confederação]</p>
+
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- PARTE 6: RODAPÉ -->
+    <footer>
+        <p>Copa do Mundo Feminina 2027</p>
+    </footer>
+
 </body>
 </html>
