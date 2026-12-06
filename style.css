@@ -579,3 +579,172 @@ footer a {
   }
   
 }
+
+/* ORGANIZAÇÃO PRINCIPAL */
+
+.conteudo {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 35px;
+
+    align-items: start;
+}
+
+/* TÍTULO */
+
+.jogos h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.jogos > p {
+    margin-bottom: 20px;
+    color: #0dced4;
+}
+
+/* CARDS DOS JOGOS */
+
+.jogo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 12px;
+
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+/* DATA */
+
+.data {
+    background-color: #f1f1f1;
+    border-radius: 10px;
+
+    width: 90px;
+    height: 60px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.data strong {
+    font-size: 22px;
+}
+
+.data span {
+    font-size: 13px;
+}
+
+/* INFORMAÇÕES DOS JOGOS */
+
+.informacoes h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.informacoes p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* FORMULÁRIO */
+
+.palpite {
+    background-color: #f1f1f1;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.palpite h2 {
+    margin-bottom: 4px;
+}
+
+.palpite > p {
+    margin-bottom: 18px;
+    color: #2ca9f1;
+}
+
+/* CAMPOS */
+
+.palpite form > label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.palpite input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+/* CAMPOS DE GOLS */
+
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: white;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.gols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.gols label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+/* BOTÃO */
+
+button {
+    background-color: #171717;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 13px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* RODAPÉ */
+
+footer {
+    border-top: 1px solid #ddd;
+    padding: 20px max(calc((100% - 1100px) / 2), 20px);
+    color: #666;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 750px) {
+    .conteudo {
+        grid-template-columns: 1fr;
+    }
+}

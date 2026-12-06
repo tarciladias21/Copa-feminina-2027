@@ -1,99 +1,267 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <!-- Configurações da página -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seleções - Copa Feminina 2027</title>
+
+    <title>Jogos - Copa Feminina 2027</title>
+
+    <!-- Fonte -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- PARTE 1: CABEÇALHO -->
+    <!-- CABEÇALHO -->
     <header>
-    <div>
-      <a href="#">Copa Feminina 2027</a>
-      <nav aria-label="Principal">
-        <ul>
-          <li><a href="index.html" aria-current="page">Início</a></li>
-          <li><a href="selecoes.html">Seleções</a></li>
-          <li><a href="sedes.html">Sedes</a></li>
-          <li><a href="jogos.html">Jogos</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+        <div>
+            <a href="#">Copa Feminina 2027</a>
 
-    <main>
-          <h1>Jogos do Brasil</h1>
-                      <p>Fase de grupos. As adiversárias saen no sorteio.</p>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="selecoes.html">Seleções</a></li>
+                    <li><a href="sedes.html">Sedes</a></li>
+                    <li><a href="jogos.html" aria-current="page">Jogos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-                      <div class="card"> 
 
-                          </div class="Bandeira">
-                             <br>
-                                 <h3>24</h3>
-                                 Jun
-                          </div>
-                          <h3>Brasil x [Camarões]</h3>
-                                 Rio de Janeiro - Maracanã · jogo de abertura
-                                <br>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
 
-                        <div class="card"> 
+        <!-- LADO ESQUERDO: JOGOS -->
+        <section class="jogos">
 
-                          </div class="Bandeira">
-                             <br>
-                                 <h3>29</h3>
-                                 Jun
-                          </div>
-                          <h3>Brasil x [Corinthians]</h3>
-                                 São Paulo - [Neo Química Arena]
-                                 <br>
-                            <div class="card"> 
+            <h1>Jogos do Brasil</h1>
 
-                          </div class="Bandeira">
-                             <br>
-                                 <h3>04</h3>
-                                 Jul
-                          </div>
-                          <h3>Brasil x [Bula]</h3>
-                                 Brasília [Estádio Nacional]
-                                
-                             <section>
-                                <h2>Deixe seu palpite</h2>
-                                <p>Campos com * são obrigatórios</p>
+            <p>Fase de grupos. As adversárias saem no sorteio.</p>
 
-                                <form action="buscar.html" method="get">
-                                    <div class="campo-formulario">
-                                    <label for="nome">Nome *</label>
-                                    <input type="text" id="nome" name="nome" placeholder="Ex: Tarcilla" required>
-                                      <label for="email">E-mail *</label>
-                                    <input type="email" id="email" name="email" placeholder="Ex: tarcilla@example.com" required>
-                                    </div>
- 
-                                </form>
-                                <h4> Brasil x [Adversária] . 24/06 </h4>
-                                <label>Gols do Brasil</label>
-                                <input type ="number">
-                                <label>Gols do Adversária</label>
-                                <input type ="number">
-                            
-                                <div></div>
-                                <h4> Brasil x [Adversária] . 29/06 </h4>
-                                <label>Gols do Brasil</label>
-                                <input type ="number">
-                                <label>Gols do Adversária</label>
-                                <input type ="number">
+            <div class="lista-jogos">
 
-                                <div></div>
-                                <h4> Brasil x [Adversária] . 04/07 </h4>
-                                <label>Gols do Brasil</label>
-                                <input type ="number">
-                                <label>Gols do Adversária</label>
-                                <input type ="number">
-                                <br>
-                                <button type="submit">Enviar Palpite</button>
+                <!-- PRIMEIRO JOGO -->
+                <article class="jogo">
+
+                    <div class="data">
+                        <h3>24</h3>
+                        <span>Jun</span>
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Brasil x [Camarões]</h3>
+                        <p>Rio de Janeiro - Maracanã · jogo de abertura</p>
+                    </div>
+
+                </article>
+
+
+                <!-- SEGUNDO JOGO -->
+                <article class="jogo">
+
+                    <div class="data">
+                        <h3>29</h3>
+                        <span>Jun</span>
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Brasil x [Corinthians]</h3>
+                        <p>São Paulo - [Neo Química Arena]</p>
+                    </div>
+
+                </article>
+
+
+                <!-- TERCEIRO JOGO -->
+                <article class="jogo">
+
+                    <div class="data">
+                        <h3>04</h3>
+                        <span>Jul</span>
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Brasil x [Bula]</h3>
+                        <p>Brasília - [Estádio Nacional]</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LADO DIREITO: FORMULÁRIO -->
+        <section class="palpite">
+
+            <h2>Deixe seu palpite</h2>
+
+            <p>Campos com * são obrigatórios.</p>
+
+            <form>
+
+                <!-- NOME -->
+                <label for="nome">Nome *</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Ex: Tarcilla"
+                    required
+                >
+
+
+                <!-- E-MAIL -->
+                <label for="email">E-mail *</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Ex: tarcilla@example.com"
+                    required
+                >
+
+
+                <!-- PRIMEIRO JOGO -->
+                <fieldset>
+
+                    <legend>Brasil x [Adversária] · 24/06</legend>
+
+                    <div class="gols">
+
+                        <div>
+                            <label for="brasil1">Gols do Brasil</label>
+
+                            <input
+                                type="number"
+                                id="brasil1"
+                                name="brasil1"
+                                min="0"
+                                required
+                            >
+                        </div>
+
+                        <div>
+                            <label for="adversaria1">Gols da adversária</label>
+
+                            <input
+                                type="number"
+                                id="adversaria1"
+                                name="adversaria1"
+                                min="0"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- SEGUNDO JOGO -->
+                <fieldset>
+
+                    <legend>Brasil x [Adversária] · 29/06</legend>
+
+                    <div class="gols">
+
+                        <div>
+                            <label for="brasil2">Gols do Brasil</label>
+
+                            <input
+                                type="number"
+                                id="brasil2"
+                                name="brasil2"
+                                min="0"
+                                required
+                            >
+                        </div>
+
+                        <div>
+                            <label for="adversaria2">Gols da adversária</label>
+
+                            <input
+                                type="number"
+                                id="adversaria2"
+                                name="adversaria2"
+                                min="0"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- TERCEIRO JOGO -->
+                <fieldset>
+
+                    <legend>Brasil x [Adversária] · 04/07</legend>
+
+                    <div class="gols">
+
+                        <div>
+                            <label for="brasil3">Gols do Brasil</label>
+
+                            <input
+                                type="number"
+                                id="brasil3"
+                                name="brasil3"
+                                min="0"
+                                required
+                            >
+                        </div>
+
+                        <div>
+                            <label for="adversaria3">Gols da adversária</label>
+
+                            <input
+                                type="number"
+                                id="adversaria3"
+                                name="adversaria3"
+                                min="0"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- BOTÃO -->
+                <button type="submit">Enviar palpite</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            Projeto escolar de Desenvolvimento Web ·
+            Fontes dos dados: [links das fontes]
+        </p>
+
+    </footer>
+
+</body>
+</html>
