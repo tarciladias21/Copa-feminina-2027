@@ -3,6 +3,7 @@
    Fonte: Inter · Paleta: preto, branco e cinzas
    ========================================================== */
 
+
 /* ---------- Reset ---------- */
 * {
   box-sizing: border-box;
@@ -576,4 +577,5 @@ footer a {
   #contagem span {
     font-size: 28px;
   }
+  
 }
