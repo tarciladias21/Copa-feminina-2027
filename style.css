@@ -565,7 +565,7 @@ footer p {
 }
 
 footer a {
-  color: #1F1F1F;
+  color: #070707;
 }
 
 /* ---------- Responsivo ---------- */
@@ -603,7 +603,7 @@ footer a {
 
 .jogos > p {
     margin-bottom: 20px;
-    color: #05da17;
+    color: #000000;
 }
 
 /* CARDS DOS JOGOS */
@@ -694,7 +694,7 @@ footer a {
 fieldset {
     border: 1px solid #000000;
     border-radius: 10px;
-    background-color:  #073bace1;
+    background-color:  #0bb405e1;
     padding: 12px;
     margin-bottom: 15px;
 }
