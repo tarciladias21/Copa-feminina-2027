@@ -164,7 +164,7 @@ main {
 }
 
 #contagem > div > div {
-  background: #56d105;
+  background: #27c008;
   border: 1px solid #BDBDBD;
   border-radius: 10px;
   padding: 16px 20px;
@@ -314,7 +314,7 @@ body {
 
 /* ---------- Header ---------- */
 header {
-  border-bottom: 1px solid #43cc0dc9;
+  border-bottom: 1px solid #27c008;
 }
 
 header > div {
@@ -399,13 +399,13 @@ main {
 .placeholder {
   flex: 1 1 380px;
   aspect-ratio: 4 / 3;
-  border: 2px dashed #9E9E9E;
-  background: #F2F2F2;
+  border: 2px dashed #0e00d3;
+  background: #129e00;
   border-radius: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #ffffff;
+  color: #000000;
   font-size: 15px;
   text-align: center;
   padding: 16px;
@@ -415,7 +415,7 @@ main {
 .btn-primary {
   display: inline-block;
   padding: 14px 22px;
-  background: #209c01;
+  background: #27c008;
   color: #FFFFFF;
   text-decoration: none;
   border-radius: 8px;
@@ -425,7 +425,7 @@ main {
 .btn-outline {
   display: inline-block;
   padding: 14px 22px;
-  border: 2px solid #209c01;
+  border: 2px solid #27c008;
   color: #1F1F1F;
   text-decoration: none;
   border-radius: 8px;
@@ -435,7 +435,7 @@ main {
 
 /* ---------- Contagem regressiva (#contagem) ---------- */
 #contagem {
-  background: #073bace1;
+  background: #0929e0;
   border-radius: 12px;
   padding: 32px 24px;
   display: flex;
@@ -457,7 +457,7 @@ main {
 }
 
 #contagem > div > div {
-  background: #bad80e;
+  background: #ffffff;
   border: 1px solid #ffffff;
   border-radius: 10px;
   padding: 16px 20px;
@@ -482,7 +482,7 @@ main {
 /* ---------- Ingressos (#ingressos) ---------- */
 #ingressos {
   margin-top: 32px;
-  border: 2px solid #1F1F1F;
+  border: 2px solid #08f700;
   border-radius: 12px;
   padding: 28px 24px;
   display: flex;
@@ -552,7 +552,7 @@ main {
 
 /* ---------- Footer ---------- */
 footer {
-  border-top: 1px solid #8a1313;
+  border-top: 1px solid #ced11a;
   margin-top: 64px;
 }
 
@@ -603,7 +603,7 @@ footer a {
 
 .jogos > p {
     margin-bottom: 20px;
-    color: #000000;
+    color: #cfc1c1;
 }
 
 /* CARDS DOS JOGOS */
@@ -613,7 +613,7 @@ footer a {
     align-items: center;
     gap: 15px;
 
-    border: 1px solid #ccc;
+    border: 1px solid #ffffff;
     border-radius: 12px;
 
     padding: 16px;
@@ -658,18 +658,18 @@ footer a {
 /* FORMULÁRIO */
 
 .palpite {
-    background-color: #09b117;
+    background-color: #ffffff;
     padding: 24px;
     border-radius: 12px;
 }
 
 .palpite h2 {
-    margin-bottom: 4px;
+    margin-bottom: px;
 }
 
 .palpite > p {
     margin-bottom: 18px;
-    color: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 0%);
 }
 
 /* CAMPOS */
@@ -694,7 +694,7 @@ footer a {
 fieldset {
     border: 1px solid #000000;
     border-radius: 10px;
-    background-color:  #073bace1; rgb(4, 14, 156);
+    background-color:  #073bace1;
     padding: 12px;
     margin-bottom: 15px;
 }
@@ -719,7 +719,7 @@ legend {
 /* BOTÃO */
 
 button {
-    background-color: #e5f744;
+    background-color: #dff518;
     color: rgb(0, 0, 0);
     border: none;
     border-radius: 9px;
@@ -729,15 +729,15 @@ button {
 }
 
 button:hover {
-    background-color: #444;
+    background-color: #f1f51a;
 }
 
 /* RODAPÉ */
 
 footer {
-    border-top: 1px solid #ddd;
+    border-top: 1px solid #fbff23;
     padding: 20px max(calc((100% - 1100px) / 2), 20px);
-    color: #666;
+    color: #000000;
     font-size: 13px;
 }
 
@@ -750,7 +750,7 @@ footer {
 }
 body {
     font-family: 'Inter', system-ui, sans-serif;
-    background-color: #27c008;
+    background-color: #fbff23;
     color: #000000;
     line-height: 1.5;
 }
