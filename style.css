@@ -552,7 +552,7 @@ main {
 
 /* ---------- Footer ---------- */
 footer {
-  border-top: 1px solid #ced11a;
+  border-top: 1px solid #ffee03;
   margin-top: 64px;
 }
 
@@ -603,7 +603,7 @@ footer a {
 
 .jogos > p {
     margin-bottom: 20px;
-    color: #cfc1c1;
+    color: #05da17;
 }
 
 /* CARDS DOS JOGOS */
@@ -719,7 +719,7 @@ legend {
 /* BOTÃO */
 
 button {
-    background-color: #dff518;
+    background-color: #ffee03;
     color: rgb(0, 0, 0);
     border: none;
     border-radius: 9px;
@@ -729,13 +729,13 @@ button {
 }
 
 button:hover {
-    background-color: #f1f51a;
+    background-color: #ffee03;
 }
 
 /* RODAPÉ */
 
 footer {
-    border-top: 1px solid #fbff23;
+    border-top: 1px solid #ffee03;
     padding: 20px max(calc((100% - 1100px) / 2), 20px);
     color: #000000;
     font-size: 13px;
@@ -750,7 +750,7 @@ footer {
 }
 body {
     font-family: 'Inter', system-ui, sans-serif;
-    background-color: #fbff23;
+    background-color: #ffee03;
     color: #000000;
     line-height: 1.5;
 }
@@ -760,7 +760,7 @@ header {
     line-height: 1.5;
 }
 main {
-background-color: #eaf823;
+background-color: #ffee03;
     color: #000000;
     line-height: 1.5;
 }
@@ -771,7 +771,7 @@ hero {
     line-height: 1.5;
 }
 botoes{
-  background-color: #c9ec66;
+  background-color: #000000;
     color: #000000;
     line-height: 1.5;
 }
