@@ -1,25 +1,199 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Início • Copa Feminina 2027</title>
+
+    <title>Seleções - Copa Feminina 2027</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <!-- CABEÇALHO -->
     <header>
-        <div>
-            <a href="index.html">Copa Feminina 2027</a>
-            <nav aria-label="Navegação principal">
+        <div class="cabecalho">
+
+            <a href="index.html" class="logo">
+                Copa Feminina 2027
+            </a>
+
+            <nav aria-label="Principal">
                 <ul>
                     <li><a href="index.html">Início</a></li>
-                    <li><a href="selecoes.html">Seleções</a></li>
+                    <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
                     <li><a href="sedes.html">Sedes</a></li>
                     <li><a href="jogos.html">Jogos</a></li>
                 </ul>
             </nav>
+
         </div>
     </header>
 
-    
+    <main>
+
+        <!-- TÍTULO -->
+        <section id="hero">
+
+            <h1>Seleções classificadas</h1>
+
+            <p>
+                32 vagas no total. A lista cresce conforme
+                as eliminatórias e a repescagem terminam.
+            </p>
+
+        </section>
+
+        <!-- FILTROS E PESQUISA -->
+        <section class="painel-filtros">
+
+            <div class="botoes">
+
+                <a href="todos.html" class="btn-primary">Todas</a>
+
+                <a href="AFC.html" class="btn-outline">AFC</a>
+
+                <a href="CAF.html" class="btn-outline">CAF</a>
+
+                <a href="Concacaf.html" class="btn-outline">Concacaf</a>
+
+                <a href="Conmebol.html" class="btn-outline">Conmebol</a>
+
+                <a href="OFC.html" class="btn-outline">OFC</a>
+
+                <a href="UEFA.html" class="btn-outline">UEFA</a>
+
+            </div>
+
+            <div class="pesquisa">
+
+                <form action="buscar.html" method="get">
+
+                    <label for="busca">
+                        Buscar seleção
+                    </label>
+
+                    <input
+                        type="text"
+                        id="busca"
+                        name="busca"
+                        placeholder="Digite um nome"
+                        required
+                    >
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- CARDS DAS SELEÇÕES -->
+        <section class="lista-selecoes">
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/JapanFA.png" alt="Japão">
+                </div>
+
+                <h3>JAPÃO</h3>
+                <p>AFC</p>
+
+            </article>
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/camaroes.png" alt="Camarões">
+                </div>
+
+                <h3>CAMARÕES</h3>
+                <p>CAF</p>
+
+            </article>
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/_Canadá.png" alt="Canadá">
+                </div>
+
+                <h3>CANADÁ</h3>
+                <p>CONCACAF</p>
+
+            </article>
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/Corinthians.png" alt="Corinthians">
+                </div>
+
+                <h3>CORINTHIANS</h3>
+                <p>CONMEBOL</p>
+
+            </article>
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/taiti.png" alt="Taiti">
+                </div>
+
+                <h3>TAITI</h3>
+                <p>OFC</p>
+
+            </article>
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/inited.png" alt="Manchester United">
+                </div>
+
+                <h3>MANCHESTER UNITED</h3>
+                <p>UEFA</p>
+
+            </article>
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/tailandia.png" alt="Tailândia">
+                </div>
+
+                <h3>TAILÂNDIA</h3>
+                <p>AFC</p>
+
+            </article>
+
+            <article class="card">
+
+                <div class="bandeira">
+                    <img src="img.copa/bula.png" alt="Bula">
+                </div>
+
+                <h3>BULA</h3>
+                <p>OFC</p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Copa do Mundo Feminina 2027</p>
+    </footer>
+
 </body>
 </html>

@@ -3,54 +3,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jogos do Brasil · Copa Feminina 2027</title>
+
+    <title>Sedes - Copa Feminina 2027</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- CABEÇALHO -->
     <header>
         <div>
-            <a href="index.html">Copa Feminina 2027</a>
-        </div>
-        <nav aria-label="principal">
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="selecoes.html">Seleções</a></li>
-                <li><a href="sedes.html">Sedes</a></li>
-                <li><a href="jogos.html">Jogos</a></li>
-            </ul>
-        </nav>
-    </header>
-          <section>
-    <h1>Cidades-sede</h1>
-    <p>Oito cidades, em quatro regiões do país, recebem os jogos.</p>
+            <a href="#">Copa Feminina 2027</a>
 
-    <div class="lista-sedes">
-        <article class="card">
-            <div class="foto-estadio">
-                <span>Foto do estádio</span>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="selecoes.html">Seleções</a></li>
+                    <li><a href="sedes.html" aria-current="page">Sedes</a></li>
+                    <li><a href="jogos.html">Jogos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section>
+            <h1>Cidades-sede</h1>
+
+            <p>
+                Oito cidades, em quatro regiões do país,
+                recebem os jogos.
+            </p>
+
+            <!-- LISTA DE CIDADES -->
+            <div class="lista-sedes">
+
+                <!-- BELO HORIZONTE -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/bh.jpg"width="125" height="125" alt="Estádio Mineirão">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Belo Horizonte</h3>
+                        <p class="estadio">Mineirão</p>
+                        <p class="detalhes">62 mil espectadores 
+                            <p> • 1 jogo</p>
+                    </div>
+                </article>
+
+                <!-- BRASÍLIA -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/brasilia.jpg"width="125" height="125" alt="Estádio Nacional">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Brasília</h3>
+                        <p class="estadio">Estádio Nacional</p>
+                        <p class="detalhes">72.788 espectadores 
+                            <p> 1 jogo</p>
+                    </div>
+                </article>
+
+                <!-- FORTALEZA -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/arena castelão.webp"width="125" height="125" alt="Arena Castelão">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Fortaleza</h3>
+                        <p class="estadio">Arena Castelão</p>
+                        <p class="detalhes">63.904 espectadores 
+                            <p> • 2 jogos</p>
+                        </p>
+                    </div>
+                </article>
+
+                <!-- PORTO ALEGRE -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/beira rio.jpg"width="125" height="125" alt="Estádio Beira-Rio">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Porto Alegre</h3>
+                        <p class="estadio">Beira-Rio</p>
+                        <p class="detalhes">50.842 espectadores </p>
+                            <p> • 3 jogos</p>
+                    
+                    </div>
+                </article>
+
+                <!-- RECIFE -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/arena pe.jpg"width="125" height="125" alt="Arena Pernambuco">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Recife</h3>
+                        <p class="estadio">Arena Pernambuco</p>
+                        <p class="detalhes">45.845 espectadores • 6 jogos</p>
+                    </div>
+                </article>
+
+                <!-- RIO DE JANEIRO -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/maraca.jpg"width="125" height="125" alt="Maracanã">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Rio de Janeiro</h3>
+                        <p class="estadio">Maracanã</p>
+                        <p class="detalhes">78.838 espectadores • 1 jogo</p>
+                    </div>
+                </article>
+
+                <!-- SALVADOR -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/fontenova.jpg" width="125" height="125" altura="80" alt="Arena Fonte Nova">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>Salvador</h3>
+                        <p class="estadio">Arena Fonte Nova</p>
+                        <p class="detalhes">48.661 espectadores </p>
+                            <p>• 1 jogo</p>
+                    </div>
+                </article>
+
+                <!-- SÃO PAULO -->
+                <article class="card">
+                    <div class="foto-estadio">
+                        <img src="img.copa/sp.webp" width="125" height="125" alt="Neo Química Arena">
+                    </div>
+
+                    <div class="informacoes">
+                        <h3>São Paulo</h3>
+                        <p class="estadio">Neo Química Arena</p>
+                        <p class="detalhes">48.905 espectadores </p>
+                            <p>• 4 jogos</p>
+                    </div>
+                </article>
+
             </div>
-            <h3>Belo Horizonte</h3>
-            <p class="estadio">Mineirão</p>
-            <p class="detalhes">[Capacidade] • [Jogos na sede]</p>
-        </article>
-             <div class="foto-estadio">
-                <span>Foto do estádio</span>
-            <h3>Brasília</h3>
-            <p class="estadio">Estadio Nacional</p>
-            <p class="detalhes">[Capacidade] • [Jogos na sede]</p>
-        </article>
-             <div class="foto-estadio">
-                <span>Foto do estádio</span>
-            <h3>Fortaleza</h3>
-            <p class="estadio">Arena Castelão</p>
-            <p class="detalhes">[Capacidade] • [Jogos na sede]</p>
-        </article>
-             <div class="foto-estadio">
-                <span>Foto do estádio</span>
-            <h3>Fortaleza</h3>
-            <p class="estadio">Arena Castelão</p>
-            <p class="detalhes">[Capacidade] • [Jogos na sede]</p>
-        </article>
-    </div>
-</section>
-       
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Copa do Mundo Feminina 2027</p>
+    </footer>
+
+</body>
+</html>
