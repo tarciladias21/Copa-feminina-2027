@@ -47,7 +47,7 @@ header > div {
 header > div > a {
   font-weight: 700;
   font-size: 20px;
-  color: #2114db;
+  color: #3e7abe;
   text-decoration: none;
   padding: 10px 0;
 }
@@ -164,7 +164,7 @@ main {
 }
 
 #contagem > div > div {
-  background: #27c008;
+  background: #74af81;
   border: 1px solid #BDBDBD;
   border-radius: 10px;
   padding: 16px 20px;
@@ -256,7 +256,7 @@ main {
 }
 /* ---------- Footer ---------- */
 footer {
-  border-top: 1px solid #BDBDBD;
+  border-top: 1px solid #000000;
   margin-top: 64px;
 }
 
@@ -265,7 +265,7 @@ footer p {
   margin: 0 auto;
   padding: 24px;
   font-size: 14px;
-  color: #555555;
+  color: #000000;
 }
 
 footer a {
@@ -314,7 +314,7 @@ body {
 
 /* ---------- Header ---------- */
 header {
-  border-bottom: 1px solid #27c008;
+  border-bottom: 1px solid #74af81;
 }
 
 header > div {
@@ -416,7 +416,7 @@ main {
   display: inline-block;
   padding: 14px 22px;
   background: #1dbb93;
-  color: #FFFFFF;
+  color: #74af81;
   text-decoration: none;
   border-radius: 8px;
   font-weight: 600;
@@ -435,7 +435,7 @@ main {
 
 /* ---------- Contagem regressiva (#contagem) ---------- */
 #contagem {
-  background: #1a6ad3;
+  background: #2a70cc;
   border-radius: 12px;
   padding: 32px 24px;
   display: flex;
@@ -482,7 +482,7 @@ main {
 /* ---------- Ingressos (#ingressos) ---------- */
 #ingressos {
   margin-top: 32px;
-  border: 2px solid #35c030;
+  border: 2px solid #74af81;
   border-radius: 12px;
   padding: 28px 24px;
   display: flex;
@@ -776,7 +776,7 @@ botoes{
     line-height: 1.5;
 }
 footer {
-    background-color: #1cbe24;
+    background-color: #54c246;
     color: #000000;
     line-height: 1.5;
 }
@@ -786,7 +786,7 @@ ingressos {
     line-height: 1.5;
 }
 article{
-  background-color: #2170d8;
+  background-color: #3f7ccc;
     color: #000000;
     line-height: 1.5;
 }
@@ -872,10 +872,10 @@ jj
 
 /* CARDS */
 .card {
-    border: 1px solid #06913b;
+    border: 1px solid #57c07f;
     border-radius: 12px;
     padding: 16px;
-    background-color: #06913b;
+    background-color: #2b8f51;
 }
 
 
@@ -888,7 +888,7 @@ jj
 }
 
 
-kkkkkkkkkkkkkkkkkkkkkk
+
 /* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
@@ -952,7 +952,7 @@ section > p {
     border: 1px solid #000000;
     border-radius: 12px;
     overflow: hidden;
-    background: rgb(49, 173, 70);
+    background: rgb(72, 185, 91);
 }
 
 /* IMAGENS */
