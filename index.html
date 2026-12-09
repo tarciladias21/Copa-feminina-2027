@@ -1,48 +1,52 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio * Copa Feminina 2027</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copa Feminina 2027 — Brasil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!--Cabeçalho-->
-    <header>
-        <div>
-          <a href="#">Copa Feminina 2027</a>
-           <nav aria-label="principal">
+
+  <!-- Cabeçalho -->
+  <header>
+    <div>
+      <a href="#">Copa Feminina 2027</a>
+      <nav aria-label="Principal">
         <ul>
-         <li><a href="#">Inicio</a></li>
-         <li><a href="#">Seleções</a></li>
-         <li><a href="#">Sedes</a></li>
-         <li><a href="#">Jogos</a></li>
-    </ul>
- <nav>
-   </header>
-   <!--Conteúdo principal-->
-   <main>
-    <selection id="hero" aria-labelledby="hero-tiulo">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="selecoes.html">Seleções</a></li>
+          <li><a href="sedes.html">Sedes</a></li>
+          <li><a href="jogos.html">Jogos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main>
+
+    <!-- Hero -->
+    <section id="hero" aria-labelledby="hero-titulo">
       <div>
-      <p>Brasil · primeira edição na América do Sul</p>
-      <h1 id="hero-title">  Copa do Mundo Feminina 2027</h1>
-      <p>De 24 de junho a 25 de julho de 2027.</p>
-      <div>
-      <a href="jogos.html">Ver jogos do Brasil</a>
-      <a href="sedes.html">Conhecer as sedes</a>
+        <p>Brasil · primeira edição na América do Sul</p>
+        <h1 id="hero-titulo">Copa do Mundo Feminina 2027</h1>
+        <p>De 24 de junho a 25 de julho de 2027, com 32 seleções em 8 cidades-sede.</p>
+        <div>
+          <a href="jogos.html" class="btn-primary">Ver jogos do Brasil</a>
+          <a href="sedes.html" class="btn-outline">Conhecer as sedes</a>
         </div>
- </div>
+      </div>
       <figure class="placeholder">
-      <figcaption>Jogadoras posando pra foto</figcaption>
-      </figure>
-      </section id="hero" aria-labelledby="hero-title">
-     <section>
-    <!--Contagem regressiva --> 
-    <main>
-       <section id="contagem" aria-labelledby="contagem-titulo">
+        <img src="img.copa/seleção.webp" width="410" height="400" 
+          alt="Jogadoras posando para foto">
+    </section>
+
+    <!-- Contagem regressiva -->
+    <section id="contagem" aria-labelledby="contagem-titulo">
       <h2 id="contagem-titulo">Faltam para a abertura no Maracanã</h2>
       <div aria-live="polite">
         <div>
@@ -64,81 +68,77 @@
       </div>
       <p>Números atualizados por JavaScript</p>
     </section>
-        <!--Ingressos-->
-    <section id ="ingressos" aria-labelledby="ingressos-titulo">
-      <div></div>
+
+    <!-- Ingressos -->
+    <section id="ingressos" aria-labelledby="ingressos-titulo">
+      <div>
         <h2 id="ingressos-titulo">Ingressos</h2>
-        <p>A venda abre em 1º de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>.</p>
-        <div>
-          </section>
-        <a href="https://www.fifa.com/tickets" class="btn-primary" target="_blank" rel="noopener noreferrer">
-  Comprar no site da FIFA <span aria-hidden="true">↗</span>
-  <span class="sr-only">(abre em nova aba)</span>
-</a>
+        <p>A venda abre em 1º de dezembro de 2026, às 10h (horário de Brasília), com entradas a partir de R$ 30. Os ingressos são vendidos só pelo site oficial da FIFA.</p>
+      </div>
+      <a href="https://www.fifa.com/tickets" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        Comprar no site da FIFA <span aria-hidden="true">↗</span>
+        <span class="sr-only">(abre em nova aba)</span>
+      </a>
     </section>
 
-    <!--Explorar a copa-->
-     <section id="explore" aria-labelledby="explore-titulo">
+    <!-- Explore a Copa -->
+    <section id="explore" aria-labelledby="explore-titulo">
       <h2 id="explore-titulo">Explore a Copa</h2>
       <div>
         <article>
-         <h3>32 seleções</h3>
-         <p>Quem já garantiu vaga, por confederação.</p>
-         <a href="selecoes.html">Ver seleções</a>
-      </article>
+          <h3>32 seleções</h3>
+          <p>Quem já garantiu vaga, por confederação.</p>
+          <a href="selecoes.html">Ver seleções</a>
+        </article>
         <article>
-        <h3>8 cidades-sede</h3>
-        <p>Os estádios que recebem os jogos.</p>
-        <a href="sedes.html">Ver sedes</a>
-      </article>
-      <article>
-        <h3>Jogos do Brasil</h3>
-        <p>Datas, estádios e o seu palpite.</p>
-        <a href="jogos.html">Ver jogos</a>
-      </article>
+          <h3>8 cidades-sede</h3>
+          <p>Os estádios que recebem os jogos.</p>
+          <a href="sedes.html">Ver sedes</a>
+        </article>
+        <article>
+          <h3>Jogos do Brasil</h3>
+          <p>Datas, estádios e o seu palpite.</p>
+          <a href="jogos.html">Ver jogos</a>
+        </article>
       </div>
     </section>
 
-    </main>
+    <!-- JavaScript — Contador regressivo -->
+<script>
+  var abertura = new Date(2027, 5, 24, 16, 0, 0).getTime();
+  var elDias = document.getElementById('cd-days');
+  var elHoras = document.getElementById('cd-hours');
+  var elMinutos = document.getElementById('cd-minutes');
+  var elSegundos = document.getElementById('cd-seconds');
 
-    <!--Rodapé-->
-     <footer>
-    <p>
-      Fontes dos dados:
-      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">FIFA</a>,
-      <a href="https://www.cbf.com.br" target="_blank" rel="noopener noreferrer">CBF</a>
-    </p>
-  </footer>
-  
-  <!-- JavaScript — Contador regressivo -->
-  <script>
-    var abertura = new Date(2027, 5, 24, 16, 0, 0).getTime();
-    var elDias = document.getElementById('cd-days');
-    var elHoras = document.getElementById('cd-hours');
-    var elMinutos = document.getElementById('cd-minutes');
-    var elSegundos = document.getElementById('cd-seconds');
+  function atualizarContador() {
+  var agora = Date.now();
+  var diferenca = abertura - agora;
+  if (diferenca < 0) diferenca = 0;
 
-    function atualizarContador() {
-      var agora = Date.now();
-      var diferenca = abertura - agora;
-      if (diferenca < 0) diferenca = 0;
+  var dias = Math.floor(diferenca / 86400000);
+  var horas = Math.floor((diferenca % 86400000) / 3600000);
+  var minutos = Math.floor((diferenca % 3600000) / 60000);
+  var segundos = Math.floor((diferenca % 60000) / 1000);
 
-      var dias = Math.floor(diferenca / 86400000);
-      var horas = Math.floor((diferenca % 86400000) / 3600000);
-      var minutos = Math.floor((diferenca % 3600000) / 60000);
-      var segundos = Math.floor((diferenca % 60000) / 1000);
+  elDias.textContent = String(dias).padStart(3, '0');
+  elHoras.textContent = String(horas).padStart(2, '0');
+  elMinutos.textContent = String(minutos).padStart(2, '0');
+  elSegundos.textContent = String(segundos).padStart(2, '0');
+}
+ atualizarContador();
+setInterval(atualizarContador, 1000);
+</script>
 
-      elDias.textContent = String(dias).padStart(3, '0');
-      elHoras.textContent = String(horas).padStart(2, '0');
-      elMinutos.textContent = String(minutos).padStart(2, '0');
-      elSegundos.textContent = String(segundos).padStart(2, '0');
-    }
+   </div>
+      </main>
 
-    atualizarContador();
-    setInterval(atualizarContador, 1000);
-  </script>
+    <!-- PARTE 5: RODAPÉ -->
+    <footer>
+        <p>Copa do Mundo Feminina 2027</p>
+    </footer>
 
 </body>
 </html>
-     
 
+   
