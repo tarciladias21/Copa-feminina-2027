@@ -7,6 +7,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="Confira os jogos do Brasil na Copa do Mundo Feminina 2027 e registre seus palpites.">
+
     <title>Jogos - Copa Feminina 2027</title>
 
     <!-- Fonte -->
@@ -23,31 +25,45 @@
 
     <!-- CABEÇALHO -->
     <header>
-        <div>
-            <a href="#">Copa Feminina 2027</a>
 
-            <nav aria-label="Principal">
+        <div>
+            <a href="index.html">
+                <strong>Copa Feminina 2027</strong>
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav aria-label="Menu principal">
+
                 <ul>
                     <li><a href="index.html">Início</a></li>
                     <li><a href="selecoes.html">Seleções</a></li>
                     <li><a href="sedes.html">Sedes</a></li>
-                    <li><a href="jogos.html" aria-current="page">Jogos</a></li>
+                    <li>
+                        <a href="jogos.html" aria-current="page">
+                            Jogos
+                        </a>
+                    </li>
                 </ul>
+
             </nav>
         </div>
+
     </header>
 
 
     <!-- CONTEÚDO PRINCIPAL -->
     <main class="conteudo">
 
-        <!-- LADO ESQUERDO: JOGOS -->
-        <section class="jogos">
+        <!-- SEÇÃO DOS JOGOS -->
+        <section class="jogos" aria-labelledby="titulo-jogos">
 
-            <h1>Jogos do Brasil</h1>
+            <h1 id="titulo-jogos">Jogos do Brasil</h1>
 
-            <p>Fase de grupos. As adversárias saem no sorteio.</p>
+            <p>
+                Fase de grupos. As adversárias saem no sorteio.
+            </p>
 
+            <!-- Lista de jogos -->
             <div class="lista-jogos">
 
                 <!-- PRIMEIRO JOGO -->
@@ -60,7 +76,10 @@
 
                     <div class="informacoes">
                         <h3>Brasil x [Camarões]</h3>
-                        <p>Rio de Janeiro - Maracanã · jogo de abertura</p>
+
+                        <p>
+                            Rio de Janeiro - Maracanã · jogo de abertura
+                        </p>
                     </div>
 
                 </article>
@@ -76,7 +95,10 @@
 
                     <div class="informacoes">
                         <h3>Brasil x [Corinthians]</h3>
-                        <p>São Paulo - [Neo Química Arena]</p>
+
+                        <p>
+                            São Paulo - [Neo Química Arena]
+                        </p>
                     </div>
 
                 </article>
@@ -92,7 +114,10 @@
 
                     <div class="informacoes">
                         <h3>Brasil x [Bula]</h3>
-                        <p>Brasília - [Estádio Nacional]</p>
+
+                        <p>
+                            Brasília - [Estádio Nacional]
+                        </p>
                     </div>
 
                 </article>
@@ -102,40 +127,49 @@
         </section>
 
 
-        <!-- LADO DIREITO: FORMULÁRIO -->
-        <section class="palpite">
+        <!-- SEÇÃO DO FORMULÁRIO DE PALPITES -->
+        <section class="palpite" aria-labelledby="titulo-palpite">
 
-            <h2>Deixe seu palpite</h2>
+            <h2 id="titulo-palpite">Deixe seu palpite</h2>
 
             <p>Campos com * são obrigatórios.</p>
 
-            <form>
+            <form action="#" method="post">
 
-                <!-- NOME -->
-                <label for="nome">Nome *</label>
+                <!-- DADOS DO USUÁRIO -->
+                <div>
 
-                <input
-                    type="text"
-                    id="nome"
-                    name="nome"
-                    placeholder="Ex: Tarcilla"
-                    required
-                >
+                    <label for="nome">Nome *</label>
 
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Ex: Tarcilla"
+                        autocomplete="name"
+                        required
+                    >
 
-                <!-- E-MAIL -->
-                <label for="email">E-mail *</label>
-
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Ex: tarcilla@example.com"
-                    required
-                >
+                </div>
 
 
-                <!-- PRIMEIRO JOGO -->
+                <div>
+
+                    <label for="email">E-mail *</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Ex: tarcilla@example.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PALPITE DO PRIMEIRO JOGO -->
                 <fieldset>
 
                     <legend>Brasil x [Adversária] · 24/06</legend>
@@ -143,25 +177,31 @@
                     <div class="gols">
 
                         <div>
-                            <label for="brasil1">Gols do Brasil</label>
+                            <label for="brasil1">
+                                Gols do Brasil
+                            </label>
 
                             <input
                                 type="number"
                                 id="brasil1"
                                 name="brasil1"
                                 min="0"
+                                step="1"
                                 required
                             >
                         </div>
 
                         <div>
-                            <label for="adversaria1">Gols da adversária</label>
+                            <label for="adversaria1">
+                                Gols da adversária
+                            </label>
 
                             <input
                                 type="number"
                                 id="adversaria1"
                                 name="adversaria1"
                                 min="0"
+                                step="1"
                                 required
                             >
                         </div>
@@ -171,7 +211,7 @@
                 </fieldset>
 
 
-                <!-- SEGUNDO JOGO -->
+                <!-- PALPITE DO SEGUNDO JOGO -->
                 <fieldset>
 
                     <legend>Brasil x [Adversária] · 29/06</legend>
@@ -179,25 +219,31 @@
                     <div class="gols">
 
                         <div>
-                            <label for="brasil2">Gols do Brasil</label>
+                            <label for="brasil2">
+                                Gols do Brasil
+                            </label>
 
                             <input
                                 type="number"
                                 id="brasil2"
                                 name="brasil2"
                                 min="0"
+                                step="1"
                                 required
                             >
                         </div>
 
                         <div>
-                            <label for="adversaria2">Gols da adversária</label>
+                            <label for="adversaria2">
+                                Gols da adversária
+                            </label>
 
                             <input
                                 type="number"
                                 id="adversaria2"
                                 name="adversaria2"
                                 min="0"
+                                step="1"
                                 required
                             >
                         </div>
@@ -207,7 +253,7 @@
                 </fieldset>
 
 
-                <!-- TERCEIRO JOGO -->
+                <!-- PALPITE DO TERCEIRO JOGO -->
                 <fieldset>
 
                     <legend>Brasil x [Adversária] · 04/07</legend>
@@ -215,25 +261,31 @@
                     <div class="gols">
 
                         <div>
-                            <label for="brasil3">Gols do Brasil</label>
+                            <label for="brasil3">
+                                Gols do Brasil
+                            </label>
 
                             <input
                                 type="number"
                                 id="brasil3"
                                 name="brasil3"
                                 min="0"
+                                step="1"
                                 required
                             >
                         </div>
 
                         <div>
-                            <label for="adversaria3">Gols da adversária</label>
+                            <label for="adversaria3">
+                                Gols da adversária
+                            </label>
 
                             <input
                                 type="number"
                                 id="adversaria3"
                                 name="adversaria3"
                                 min="0"
+                                step="1"
                                 required
                             >
                         </div>
@@ -243,21 +295,27 @@
                 </fieldset>
 
 
-                <!-- BOTÃO -->
-                <button type="submit">Enviar palpite</button>
+                <!-- BOTÃO DE ENVIO -->
+                <button type="submit">
+                    Enviar palpite
+                </button>
 
             </form>
 
         </section>
 
-           </main>
+    </main>
 
-    <!-- PARTE 5: RODAPÉ -->
+
+    <!-- RODAPÉ -->
     <footer>
-        <p>Copa do Mundo Feminina 2027</p>
+
+        <p>
+            &copy; 2027 Copa do Mundo Feminina.
+            Todos os direitos reservados.
+        </p>
+
     </footer>
 
 </body>
 </html>
-
-
